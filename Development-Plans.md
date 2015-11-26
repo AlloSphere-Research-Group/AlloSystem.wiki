@@ -1,14 +1,4 @@
-About
-=====
-The purpose of this document is to list any code currently in development that may find it's way into the main repository.
-
-
-I/O
-===
-
-Remove GLUT Dependency
-----------------------
-It has already been replaced with Cocoa on OSX. As of at least OSX 10.9, GLUT is deprecated. Windows and Linux need a suitable replacement, like FreeGLUT or GLFW.
+The purpose of this page is to list any code currently in development that may find it's way into the main repository.
 
 
 Graphics
@@ -49,12 +39,12 @@ In progress:
 - removal of thin triangles (currently O(n^2)!)
 
 
-SPATIAL
-=======
+I/O
+===
 
-Parallel Transport (Lance)
---------------------------
-Kind of an enhanced Frenet frame that minimizes twisting. Can be used for tubing and in theory smooth camera movement (not tested).
+Remove GLUT Dependency
+----------------------
+It has already been replaced with Cocoa on OSX. As of at least OSX 10.9, GLUT is deprecated. Windows and Linux need a suitable replacement, like FreeGLUT or GLFW.
 
 
 PROTOCOL
@@ -67,6 +57,14 @@ This is a simple protocol for sending byte data over serial. Initially used by L
 CSV (Lance)
 -----------
 This is a class for working with comma separate value (CSV) files. Loading only at the moment.
+
+
+SPATIAL
+=======
+
+Parallel Transport (Lance)
+--------------------------
+Kind of an enhanced Frenet frame that minimizes twisting. Can be used for tubing and in theory smooth camera movement (not tested).
 
 
 EXAMPLES
