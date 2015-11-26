@@ -36,7 +36,7 @@ Completed:
 - spherical sub-division (for creating icosospheres)
 
 In progress:
-- removal of thin triangles (currently O(n^2)!)
+- removal of thin triangles; useful for cleaning up marching cubes isosurface though currently O(n^2)!
 
 
 I/O
