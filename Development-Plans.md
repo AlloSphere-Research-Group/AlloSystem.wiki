@@ -74,5 +74,6 @@ EXAMPLES
 
 Math
 ----
+- interpolation functions
 - analytic surfaces
 - plane and space curves
