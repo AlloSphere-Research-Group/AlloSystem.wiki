@@ -56,7 +56,7 @@ This is a simple protocol for sending byte data over serial. Initially used by L
 
 CSV (Lance)
 -----------
-This is a class for working with comma separate value (CSV) files. Loading only at the moment.
+This is a class for working with comma-separated value (CSV) files. Loading only at the moment.
 
 
 SPATIAL
