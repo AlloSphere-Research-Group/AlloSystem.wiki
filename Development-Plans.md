@@ -32,10 +32,10 @@ Add a flag to the Mesh class whether it should be stored on the GPU as a static 
 Mesh Functions (Lance)
 ----------------------
 Completed:
-- baked lighting
 - spherical sub-division (for creating icosospheres)
 
 In progress:
+- baked lighting; one light working, but would like support for many
 - removal of thin triangles; useful for cleaning up marching cubes isosurface though currently O(n^2)!
 
 
